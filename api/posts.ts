@@ -1,6 +1,6 @@
-import { HttpError, readBody, withErrors } from '../server/http';
-import type { ApiRequest } from '../server/http';
-import { isAuthenticated } from '../server/auth';
+import { HttpError, readBody, withErrors } from '../server/http.js';
+import type { ApiRequest } from '../server/http.js';
+import { isAuthenticated } from '../server/auth.js';
 import {
   commitChanges,
   listDirectory,
@@ -8,9 +8,9 @@ import {
   readFileBase64,
   type DirectoryEntry,
   type FileChange,
-} from '../server/github';
-import { parseFrontmatter, stringifyFrontmatter } from '../src/utils/frontmatter';
-import type { PostInput, StoredPost } from '../src/types/post';
+} from '../server/github.js';
+import { parseFrontmatter, stringifyFrontmatter } from '../src/utils/frontmatter.js';
+import type { PostInput, StoredPost } from '../src/types/post.js';
 
 /**
  * Admin CRUD for posts. Every write is a git commit; the deploy that follows

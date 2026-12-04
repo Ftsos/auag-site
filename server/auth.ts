@@ -1,6 +1,6 @@
 import { createHmac, scryptSync, timingSafeEqual } from 'node:crypto';
-import type { ApiRequest, ApiResponse } from './http';
-import { HttpError, readCookie } from './http';
+import type { ApiRequest, ApiResponse } from './http.js';
+import { HttpError, readCookie } from './http.js';
 
 /**
  * Single-password admin auth.

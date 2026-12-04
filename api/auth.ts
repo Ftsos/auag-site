@@ -1,4 +1,4 @@
-import { withErrors, readBody } from '../server/http';
+import { withErrors, readBody } from '../server/http.js';
 import {
   assertNotThrottled,
   checkPassword,
@@ -9,7 +9,7 @@ import {
   isAuthenticated,
   registerFailure,
   setSessionCookie,
-} from '../server/auth';
+} from '../server/auth.js';
 
 export default withErrors(async (req, res) => {
   if (req.method === 'GET') {

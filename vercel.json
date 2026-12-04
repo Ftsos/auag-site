@@ -1,8 +1,7 @@
 {
-  "cleanUrls": true,
   "rewrites": [
     {
-      "source": "/((?!assets/|api/|favicon.ico|robots.txt|.*\\.).*)",
+      "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
   ]
